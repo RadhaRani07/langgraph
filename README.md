@@ -1,10 +1,32 @@
+# My LangGraph Learning & Customization
+
+This repository is my fork of the original LangGraph project, maintained by LangChain.
+
+**My purpose:** To learn and explore stateful AI agents, workflow orchestration, agent memory, and human-in-the-loop systems.
+
+**Maintained by:** Radha Rani  
+**GitHub:** https://github.com/RadhaRani07
+
+### What I am exploring
+- Understanding LangGraph architecture
+- Building stateful AI agent workflows
+- Exploring nodes, edges, and shared state
+- Learning checkpointing and memory
+- Experimenting with human-in-the-loop workflows
+
+### Attribution
+Original project: https://github.com/langchain-ai/langgraph
+
+This repository is a fork for learning and customization. The original project's source code, copyright notices, and MIT License belong to their respective owners. My own contributions will be documented separately.
+
+---
+
+*Note: The learning topics listed above are areas I plan to explore; they do not imply that I have already implemented them.*
+
+
+
 <div align="center">
   <a href="https://www.langchain.com/langgraph">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/images/logo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset=".github/images/logo-light.svg">
-      <img alt="LangGraph Logo" src=".github/images/logo-dark.svg" width="50%">
-    </picture>
   </a>
 </div>
 
