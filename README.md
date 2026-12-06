@@ -1,47 +1,140 @@
-# My LangGraph Learning & Customization
+# LangGraph Learning & Customization | Radha Rani
 
-This repository is my fork of the original LangGraph project, maintained by LangChain.
+<p align="center">
+  <strong>Exploring Stateful AI Agents, Workflow Orchestration & Generative AI</strong>
+</p>
 
-**My purpose:** To learn and explore stateful AI agents, workflow orchestration, agent memory, and human-in-the-loop systems.
-
-**Maintained by:** Radha Rani  
-**GitHub:** https://github.com/RadhaRani07
-
-### What I am exploring
-- Understanding LangGraph architecture
-- Building stateful AI agent workflows
-- Exploring nodes, edges, and shared state
-- Learning checkpointing and memory
-- Experimenting with human-in-the-loop workflows
-
-### Attribution
-Original project: https://github.com/langchain-ai/langgraph
-
-This repository is a fork for learning and customization. The original project's source code, copyright notices, and MIT License belong to their respective owners. My own contributions will be documented separately.
+<p align="center">
+  <a href="https://github.com/RadhaRani07">GitHub Profile</a> •
+  <a href="https://github.com/langchain-ai/langgraph">Original LangGraph Repository</a> •
+  <a href="https://docs.langchain.com/oss/python/langgraph/overview">Official Documentation</a>
+</p>
 
 ---
 
-*Note: The learning topics listed above are areas I plan to explore; they do not imply that I have already implemented them.*
+## About This Repository
 
+Welcome to my **LangGraph Learning & Customization** repository.
 
+I am Radha Rani, a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning. I created this repository as a fork of the original [LangGraph](https://github.com/langchain-ai/langgraph) project maintained by LangChain.
 
-<div align="center">
-  <a href="https://www.langchain.com/langgraph">
-  </a>
-</div>
+My goal is to understand how modern AI agents work and explore how LangGraph can be used to build stateful, reliable, and structured AI applications.
 
-<div align="center">
-  <h3>Low-level orchestration framework for building stateful agents.</h3>
-</div>
+This repository will serve as my learning space for exploring agent workflows, memory management, graph-based execution, and human-in-the-loop systems.
 
-<div align="center">
-  <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/pypi/l/langgraph" alt="PyPI - License"></a>
-  <a href="https://pypistats.org/packages/langgraph" target="_blank"><img src="https://img.shields.io/pepy/dt/langgraph" alt="PyPI - Downloads"></a>
-  <a href="https://pypi.org/project/langgraph/" target="_blank"><img src="https://img.shields.io/pypi/v/langgraph.svg?label=%20" alt="Version"></a>
-  <a href="https://x.com/langchain_oss" target="_blank"><img src="https://img.shields.io/twitter/url/https/twitter.com/langchain_oss.svg?style=social&label=Follow%20%40LangChain" alt="Twitter / X"></a>
-</div>
+## My Learning Objectives
 
-<br>
+I am currently exploring the following areas:
+
+- **LangGraph Fundamentals:** Understanding LangGraph architecture and its core concepts.
+- **Stateful AI Agents:** Learning how to create AI agents that maintain and manage state.
+- **Nodes and Edges:** Understanding graph-based workflow design and execution.
+- **Agent Memory:** Exploring short-term and long-term memory concepts.
+- **Human-in-the-Loop:** Understanding how human feedback can be integrated into AI workflows.
+- **Checkpointing:** Learning how agent states can be saved and resumed.
+- **LLM Integration:** Exploring how Large Language Models can be connected to agent workflows.
+- **AI Application Development:** Understanding how to structure and develop practical AI applications.
+
+## Repository Information
+
+| Detail | Information |
+|---|---|
+| Repository Name | LangGraph Learning & Customization |
+| Repository Owner | Radha Rani |
+| GitHub Username | RadhaRani07 |
+| Technology | Python |
+| Framework | LangGraph |
+| Domain | Artificial Intelligence / Generative AI |
+| Repository Type | Open-Source Fork / Learning Repository |
+| Original Project | LangChain LangGraph |
+
+## Technology Stack
+
+The technologies and concepts I intend to explore include:
+
+- Python
+- LangGraph
+- LangChain
+- Large Language Models (LLMs)
+- Generative AI
+- AI Agents
+- Graph-Based Workflows
+- Memory and State Management
+
+## Getting Started
+
+To install LangGraph in your Python environment:
+
+```bash
+pip install -U langgraph
+```
+
+To verify the installation:
+
+```bash
+python -c "import langgraph; print('LangGraph installed successfully!')"
+```
+
+For detailed installation instructions, refer to the [official LangGraph documentation](https://docs.langchain.com/oss/python/langgraph/overview).
+
+## Learning Resources
+
+I am using the following resources to understand LangGraph:
+
+- [Official LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview)
+- [LangGraph Quickstart](https://docs.langchain.com/oss/python/langgraph/quickstart)
+- [LangChain Academy](https://academy.langchain.com/courses/intro-to-langgraph)
+- [LangGraph GitHub Repository](https://github.com/langchain-ai/langgraph)
+- [LangChain Documentation](https://docs.langchain.com/oss/python/langchain/overview)
+
+## Future Plans
+
+As I continue learning, I plan to:
+
+- Build small AI agent experiments using LangGraph.
+- Develop stateful AI workflows.
+- Explore agent memory and checkpointing.
+- Experiment with human-in-the-loop applications.
+- Document my learning progress and original implementations.
+- Improve my understanding through practical experimentation.
+
+*These are future learning goals, not claims of already completed implementations.*
+
+## Attribution & Credits
+
+This repository is a fork of the original [LangGraph project](https://github.com/langchain-ai/langgraph), developed and maintained by [LangChain](https://github.com/langchain-ai).
+
+All original source code, documentation, copyright notices, and license information belong to their respective owners.
+
+I respect the original project's license and attribution requirements. My own learning notes, experiments, and modifications will be identified separately as I add them.
+
+**Original Repository:** https://github.com/langchain-ai/langgraph
+
+**License:** MIT License (refer to the original repository's LICENSE file).
+
+---
+
+## About Me
+
+I am a Computer Science student specializing in Artificial Intelligence and Machine Learning, interested in Python development, Machine Learning, Deep Learning, Computer Vision, and Generative AI.
+
+I am continuously improving my technical skills through practical projects, open-source exploration, and hands-on learning.
+
+**GitHub:** https://github.com/RadhaRani07
+
+---
+
+*Learning step by step. Building practical skills. Exploring the future of AI.*
+
+---
+
+# Original LangGraph Documentation
+
+The following documentation and project information are retained from the original LangGraph repository.
+
+### Low-level orchestration framework for building stateful agents.
+
+[PyPI - License](https://opensource.org/licenses/MIT) ([image](https://camo.githubusercontent.com/390f6bace8ad36a6a0f4493fd8bc38a9b7d7f6fda2067b2307d2373cab4020eb/68747470733a2f2f696d672e736869656c64732e696f2f707970692f6c2f6c616e676772617068)) [PyPI - Downloads](https://pypistats.org/packages/langgraph) ([image](https://camo.githubusercontent.com/f3a99cf4268c770b835b8b4447da3385ecd5ae8af2701173c8d0266b08090c89/68747470733a2f2f696d672e736869656c64732e696f2f706570792f64742f6c616e676772617068)) [Version](https://pypi.org/project/langgraph/) ([image](https://camo.githubusercontent.com/a4816472f36b508a31850866522aa65a39664783f8b5d305162257334ee83a9d/68747470733a2f2fimg.shields.io/pypi/v/langgraph.svg?label=%20)) [Twitter / X](https://x.com/langchain_oss)
 
 Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents.
 
@@ -49,56 +142,45 @@ Trusted by companies shaping the future of agents – including Klarna, Replit, 
 pip install -U langgraph
 ```
 
-> [!TIP]
-> If you're looking to quickly build agents, check out **[Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview)** — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks.
+**Tip**
+
+If you're looking to quickly build agents, check out [Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview) — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks.
 
 For an equivalent JS/TS library, check out [LangGraph.js](https://github.com/langchain-ai/langgraphjs) and the [JS docs](https://docs.langchain.com/oss/javascript/langgraph/overview).
 
 ## Why use LangGraph?
 
-LangGraph provides low-level supporting infrastructure for *any* long-running, stateful workflow or agent:
+LangGraph provides low-level supporting infrastructure for any long-running, stateful workflow or agent:
 
-- **[Durable execution](https://docs.langchain.com/oss/python/langgraph/durable-execution)** — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where they left off.
-- **[Human-in-the-loop](https://docs.langchain.com/oss/python/langgraph/interrupts)** — Seamlessly incorporate human oversight by inspecting and modifying agent state at any point during execution.
-- **[Comprehensive memory](https://docs.langchain.com/oss/python/langgraph/memory)** — Create truly stateful agents with both short-term working memory for ongoing reasoning and long-term persistent memory across sessions.
-- **[Debugging with LangSmith](https://www.langchain.com/langsmith)** — Gain deep visibility into complex agent behavior with visualization tools that trace execution paths, capture state transitions, and provide detailed runtime metrics.
-- **[Production-ready deployment](https://docs.langchain.com/langsmith/deployments)** — Deploy sophisticated agent systems confidently with scalable infrastructure designed to handle the unique challenges of stateful, long-running workflows.
+- [Durable execution](https://docs.langchain.com/oss/python/langgraph/durable-execution) — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where they left off.
+- [Human-in-the-loop](https://docs.langchain.com/oss/python/langgraph/interrupts) — Incorporate human oversight by inspecting and modifying agent state at any point during execution.
+- [Comprehensive memory](https://docs.langchain.com/oss/python/langgraph/memory) — Create stateful agents with short-term working memory and long-term persistent memory.
+- [Debugging with LangSmith](https://www.langchain.com/langsmith) — Gain visibility into complex agent behavior with tracing and runtime metrics.
+- [Production-ready deployment](https://docs.langchain.com/langsmith/deployments) — Deploy sophisticated agent systems using scalable infrastructure.
 
-> [!TIP]
-> For developing, debugging, and deploying AI agents and LLM applications, see [LangSmith](https://docs.langchain.com/langsmith/home).
+**Tip**
 
-## LangGraph ecosystem
+For developing, debugging, and deploying AI agents and LLM applications, see [LangSmith](https://docs.langchain.com/langsmith/home).
 
-While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving developers a full suite of tools for building agents.
+## LangGraph Ecosystem
 
-To improve your LLM application development, pair LangGraph with:
+LangGraph integrates with other LangChain products and tools:
 
-- [Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview) – Build agents that can plan, use subagents, and leverage file systems for complex tasks.
-- [LangChain](https://docs.langchain.com/oss/python/langchain/overview) – Provides integrations and composable components to streamline LLM application development.
-- [LangSmith](https://www.langchain.com/langsmith) – Helpful for agent evals and observability. Debug poor-performing LLM app runs, evaluate agent trajectories, gain visibility in production, and improve performance over time.
-- [LangSmith Deployment](https://docs.langchain.com/langsmith/deployments) – Deploy and scale agents effortlessly with a purpose-built deployment platform for long-running, stateful workflows. Discover, reuse, configure, and share agents across teams – and iterate quickly with visual prototyping in [LangSmith Studio](https://docs.langchain.com/langsmith/studio).
-
----
+- [Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview) – Build agents that can plan, use subagents, and leverage file systems.
+- [LangChain](https://docs.langchain.com/oss/python/langchain/overview) – Integrations and composable components for LLM application development.
+- [LangSmith](https://www.langchain.com/langsmith) – Agent evaluation, observability, debugging, and monitoring.
+- [LangSmith Deployment](https://docs.langchain.com/langsmith/deployments) – Deploy and scale long-running, stateful workflows.
 
 ## Documentation
 
-- [docs.langchain.com](https://docs.langchain.com/oss/python/langgraph/overview) – Comprehensive documentation, including conceptual overviews and guides
-- [reference.langchain.com/python/langgraph](https://reference.langchain.com/python/langgraph) – API reference docs for LangGraph packages
-- [LangGraph Quickstart](https://docs.langchain.com/oss/python/langgraph/quickstart) – Get started building with LangGraph
-- [Chat LangChain](https://chat.langchain.com/) – Chat with the LangChain documentation and get answers to your questions
+- [LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview)
+- [Python API Reference](https://reference.langchain.com/python/langgraph)
+- [LangGraph Quickstart](https://docs.langchain.com/oss/python/langgraph/quickstart)
+- [Chat LangChain](https://chat.langchain.com/)
 
-**Discussions**: Visit the [LangChain Forum](https://forum.langchain.com) to connect with the community and share all of your technical questions, ideas, and feedback.
+**Discussions:** Visit the [LangChain Forum](https://forum.langchain.com/) to connect with the community.
 
-## Additional resources
+## Additional Resources
 
-- **[Guides](https://docs.langchain.com/oss/python/learn)** – Quick, actionable code snippets for topics such as streaming, adding memory & persistence, and design patterns (e.g. branching, subgraphs, etc.).
-- **[LangChain Academy](https://academy.langchain.com/courses/intro-to-langgraph)** – Learn the basics of LangGraph in our free, structured course.
-- **[Case studies](https://www.langchain.com/built-with-langgraph)** – Hear how industry leaders use LangGraph to ship AI applications at scale.
-- [Contributing Guide](https://docs.langchain.com/oss/python/contributing/overview) – Learn how to contribute to LangChain projects and find good first issues.
-- [Code of Conduct](https://github.com/langchain-ai/langchain/?tab=coc-ov-file) – Our community guidelines and standards for participation.
-
----
-
-## Acknowledgements
-
-LangGraph is inspired by [Pregel](https://research.google/pubs/pub37252/) and [Apache Beam](https://beam.apache.org/). The public interface draws inspiration from [NetworkX](https://networkx.org/documentation/latest/). LangGraph is built by LangChain Inc, the creators of LangChain, but can be used without LangChain.
+- [Guides](https://docs.langchain.com/oss/python/learn) – Tutorials and practical examples.
+- [LangChain Academy](https://academy.langchain.com/courses/intro-to-langgraph) – Free structured learning resources.
